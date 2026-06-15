@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wallet - Billetera digital</title>
+
+    <link rel="stylesheet" href="diseño.css">
+
+</head>
+<body>
+
+ <header>
+    <h1>Billetera CLP</h1>
+    <nav>
+
+       <a href="index.html">Mi wallet</a>
+       <a href="login.html">Login</a>
+       <a href="menu.html">Menu</a>
+       <a href="deposit.html">Deposito</a>
+       <a href="sendmoney.html">Sendmoney</a>
+       <a href="transactions.html">Transaction</a>
+
+    </header>
+    </nav>
+</header>
+
+<section>
+        <h2>Realizar un Depósito</h2>
+        <p>Introduce la cantidad que deseas agregar a tu saldo:</p>
+
+        <form id="formDeposito">
+            <div>
+                <label for="montoDeposito">Monto a depositar ($):</label>
+                <input 
+                    type="number" 
+                    id="montoDeposito" 
+                    name="montoDeposito" 
+                    placeholder="Ej: 5000" 
+                    min="1" 
+                    required
+                >
+            </div>
+
+            <div>
+                <button type="submit">Confirmar Depósito</button>
+            </div>
+        </form>
+
+        <div class="zona-volver">
+            <a href="menu.html" class="enlace-volver">← Volver al menú</a>
+        </div>
+
+    </section>
+
+<footer>
+
+    <p>Todos los derechos reservados 2026.</p>
+
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>

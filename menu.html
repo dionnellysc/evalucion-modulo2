@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>menu - Billetera digital</title>
+
+    <link rel="stylesheet" href="diseño.css">
+
+</head>
+<body>
+    <header>
+    <h1>Billetera digital</h1>
+    <p>Bienvenidos de nuevo</p>
+
+    <nav> 
+
+       <a href="index.html">Mi wallet</a>
+       <a href="login.html">Login</a>
+       <a href="menu.html">Menu</a>
+       <a href="deposit.html">Deposito</a>
+       <a href="sendmoney.html">Sendmoney</a>
+       <a href="transactions.html">Transaction</a>
+
+    </nav>
+   </header>
+
+<section>
+    
+    <h3>Saldo Disponible: <span class="saldo" id="saldoTexto">$100.00</span></h3>
+
+        <div class="zona-botones">
+            <button class="btn-depositar" onclick="window.location.href='deposit.html'">Depositar</button>
+            <button class="btn-enviar-dinero" onclick="window.location.href='sendmoney.html'">Enviar dinero</button>
+            <button class="btn-ver-movimientos" onclick="window.location.href='transactions.html'">Ver dinero</button>
+    </div>
+
+    <div class="zona-volver" style="margin-top: 25px;">
+            <a href="#" onclick="cerrarSesion()" class="enlace-volver">🔒 Salir de mi cuenta</a>
+    </div>
+
+
+</section>
+
+<footer>
+    <p>Todos los derechos reservados 2026.</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
